@@ -1,0 +1,157 @@
+/* ===== 基本設定 ===== */
+
+body {
+  background-color: #eeede1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== 主容器 ===== */
+.container {
+  width: 1000px;
+  background-color: white;
+  display: flex;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* ===== 左側 ===== */
+.left {
+  width: 30%;
+  background-color: #dfe7f2;
+  padding: 20px;
+  text-align: left;
+
+  /* 只留右邊空間 */
+  margin-right: 20px;   
+}
+
+.profile-img {
+  width: 100%;
+  height: auto;
+  display: block;     /* 去掉預設的空隙 */
+  margin: 0;          /* 確保沒有外距 */
+  padding: 0;         /* 確保沒有內距 */
+  border-radius: 0;   /* 取消圓角 */
+}
+
+.school-logo {
+  width: 100%;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  margin-right: 20px;   
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.about, .contact-info {
+  text-align: left;
+  margin-top: 10px;
+}
+
+
+
+.skills span {
+  display: inline-block;
+  background-color: #dce7ff;  
+  color: #5b8bd9;
+  padding: 6px 14px;
+  border-radius: 15px;
+  margin-right: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.home-lab-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* 兩欄之間距離 */
+}
+
+.box {
+  width: 48%;
+  background-color: #f0f0f0; /* 淺灰色背景 */
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.box h3 {
+  margin-bottom: 10px;
+}
+
+.box ul {
+  padding-left: 20px; /* 讓項目符號往內縮 */
+}
+
+.box li {
+  margin-bottom: 6px;
+}
+.box a {
+  text-decoration: none;     /* 取消底線 */
+  color: #3366cc;            /* 淡藍色文字 */
+}
+
+.box a:hover {
+  text-decoration: underline; /* 滑鼠移上時出現底線 */
+}
+
+
+
+.left h3 {
+  border-bottom: 2px solid #405F91;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+
+
+hr {
+  border: none;              /* 清掉預設線 */
+  border-top: 2px solid #405F91; /* 變粗、變漂亮 */
+  margin: 15px 0 15px 0;     /* 標題與內容的距離 */
+}
+
+.right h2 {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+
+.left h2 {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.left h3, .right h3 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.music-item img{
+  width: 30%;
+  height: 30%;
+  display: block;     /* 去掉預設的空隙 */
+  margin: 0 auto;          /* 確保沒有外距 */
+  padding: 0;         /* 確保沒有內距 */
+  border-radius: 0;   /* 取消圓角 */
+}
+
+.music-item {
+  text-align: center;   /* 讓圖片和文字都置中 */
+}
+
+.music {
+  display: flex;
+  justify-content: space-between; /* 平均分布 */
+  align-items: center;           /* 垂直置中 */
+  gap: 15px;                     /* 每個之間留空隙 */
+}
